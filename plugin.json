@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "swarm-harness",
+  "displayName": "Long-Running Swarm Harness",
+  "description": "GAN-inspired Planner, Generator, and Independent Evaluator harness for long-running /swarm builds with dynamic Gemini model selection, optional headless EGM Goldfish audits, SHA-256 locked contracts, weighted rubrics, and clean-slate handoffs.",
+  "version": "1.1.0",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Z4uR5d/agy_swarm_long",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Antigravity Swarm Engineering"
+  },
+  "keywords": [
+    "swarm",
+    "harness",
+    "long-running",
+    "planner",
+    "evaluator",
+    "gan",
+    "gemini",
+    "egm",
+    "goldfish"
+  ],
+  "suggestedPrompts": [
+    "/swarm Build a full-stack application using the swarm-harness Planner, Generator, and live Evaluator workflow.",
+    "/swarm Design and refine an original frontend interface with the swarm-harness 4-axis design rubric.",
+    "/swarm Execute a multi-shard parallel build with locked round contracts and adversarial verification."
+  ]
+}
